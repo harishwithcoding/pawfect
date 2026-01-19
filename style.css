@@ -390,9 +390,14 @@ section.view2 .container .intro .right {
   width: 50%;
   background-image: url("https://framerusercontent.com/images/QWgpJ9hEbq3Aw4HL2CtbHl2nI.jpg?scale-down-to=1024");
   height: 500px;
-  background-size: cover;
+  background-size: 140%;
   background-position: center;
   border-radius: 30px;
+  background-repeat: no-repeat;
+  transition: all 0.3s ease;
+}
+section.view2 .container .intro .right:hover {
+  background-size: 150%;
 }
 
 section.view3 .container .allCards {
@@ -433,9 +438,14 @@ section.view4 .container .intro .left {
   width: 50%;
   background-image: url("https://framerusercontent.com/images/iIZ9w5rwoiD2lXjeXBB0W5m6T8.jpg?scale-down-to=1024");
   height: 500px;
-  background-size: cover;
+  background-size: 135%;
   background-position: center;
   border-radius: 30px;
+  background-repeat: no-repeat;
+  transition: all 0.3s ease;
+}
+section.view4 .container .intro .left:hover {
+  background-size: 145%;
 }
 section.view4 .container .intro .right {
   width: 50%;
@@ -559,6 +569,8 @@ section.view5 .container .chooseWhy .bottom .allCards .card {
   gap: 16px;
   text-align: center;
   padding: 20px 30px;
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 section.view5 .container .chooseWhy .bottom .allCards .card img {
   width: 40px;
@@ -572,6 +584,13 @@ section.view5 .container .chooseWhy .bottom .allCards .card p {
   font-size: 18px;
   font-weight: 400;
   color: #6e6e6e;
+}
+section.view5 .container .chooseWhy .bottom .allCards .card:hover {
+  background-color: rgba(255, 85, 0, 0.0588235294);
+}
+section.view5 .container .chooseWhy .bottom .allCards .card:hover img {
+  scale: 1.2;
+  transition: all 0.3s ease;
 }
 
 section.view6 .container .aboutUs {
@@ -620,6 +639,10 @@ section.view6 .container .aboutUs .imgs img {
      object-position: center;
   overflow: hidden;
   border-radius: 30px;
+  transition: all 0.3s ease;
+}
+section.view6 .container .aboutUs .imgs img:hover {
+  transform: scale(1.02);
 }
 section.view6 .container .aboutUs .imgs video {
   width: 364px;
@@ -629,7 +652,11 @@ section.view6 .container .aboutUs .imgs video {
   -o-object-position: center;
      object-position: center;
   overflow: hidden;
+  transition: all 0.3s ease;
   border-radius: 30px;
+}
+section.view6 .container .aboutUs .imgs video:hover {
+  transform: scale(1.02);
 }
 
 section.view7 .container .service {
@@ -674,6 +701,8 @@ section.view7 .container .service .bottom .allCards .card {
   flex-direction: column;
   gap: 80px;
   padding: 20px 30px;
+  transition: all 0.3s ease;
+  border-radius: 30px;
 }
 section.view7 .container .service .bottom .allCards .card img {
   width: 40px;
@@ -681,6 +710,7 @@ section.view7 .container .service .bottom .allCards .card img {
   background-color: orangered;
   padding: 10px;
   border-radius: 50%;
+  transition: all 0.3s ease;
 }
 section.view7 .container .service .bottom .allCards .card .text {
   display: flex;
@@ -701,6 +731,14 @@ section.view7 .container .service .bottom .allCards .card .text button {
   padding: 5px 10px;
   font-size: 14px;
   border-radius: 30px;
+  cursor: pointer;
+}
+section.view7 .container .service .bottom .allCards .card:hover {
+  background-color: rgba(255, 85, 0, 0.0588235294);
+  cursor: pointer;
+}
+section.view7 .container .service .bottom .allCards .card:hover img {
+  scale: 1.2;
 }
 section.view7 .container .service .bottom .allCards .card:nth-last-child(1) {
   position: relative;
@@ -808,8 +846,13 @@ section.view8 .container .works .bottom .left {
   height: 500px;
   background-image: url("https://framerusercontent.com/images/h3ag3nzB6eAzXduUkQGSoHxnJe0.jpg");
   background-position: center;
-  background-size: cover;
+  background-size: 140%;
   border-radius: 30px;
+  transition: all 0.3s ease;
+}
+section.view8 .container .works .bottom .left:hover {
+  background-size: 150%;
+  cursor: pointer;
 }
 section.view8 .container .works .bottom .right {
   width: 50%;
@@ -882,17 +925,21 @@ section.view9 .container .review .bottom .allCards {
   gap: 50px;
 }
 section.view9 .container .review .bottom .allCards .card {
+  padding: 10px;
   width: 100%;
   display: flex;
   flex-direction: column;
   gap: 32px;
   width: 350px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
 }
 section.view9 .container .review .bottom .allCards .card .star {
   display: flex;
   gap: 2px;
 }
 section.view9 .container .review .bottom .allCards .card .star img {
+  transition: all 0.3s ease;
   width: 22px;
 }
 section.view9 .container .review .bottom .allCards .card .star p {
@@ -917,11 +964,18 @@ section.view9 .container .review .bottom .allCards .card .bottom img {
   -o-object-position: center;
      object-position: center;
   border-radius: 50%;
+  transition: all 0.3s ease;
 }
 section.view9 .container .review .bottom .allCards .card .bottom p {
   font-size: 20px;
   font-weight: 500;
   color: black;
+}
+section.view9 .container .review .bottom .allCards .card:hover {
+  background-color: rgba(255, 85, 0, 0.0588235294);
+}
+section.view9 .container .review .bottom .allCards .card:hover .bottom img {
+  scale: 1.05;
 }
 
 section.view10 .container {
@@ -1193,9 +1247,17 @@ section.view13 .container .contact .right {
   background-image: url("https://framerusercontent.com/images/vt47NEgxpMcLLECr1LmFFHnCKE.jpg?scale-down-to=1024");
   height: 550px;
   border-radius: 30px;
-  background-size: cover;
+  background-size: 100%;
   background-position: center;
   position: relative;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+section.view13 .container .contact .right .outer {
+  width: 100%;
+  height: 100%;
+  transition: all 0.3s ease;
+  background: linear-gradient(180deg, transparent 60%, rgba(255, 255, 255, 0));
 }
 section.view13 .container .contact .right .review {
   position: absolute;
@@ -1234,6 +1296,13 @@ section.view13 .container .contact .right .review .vote .rating h4 {
 }
 section.view13 .container .contact .right .review .vote .rating img {
   width: 20px;
+}
+section.view13 .container .contact .right:hover {
+  background-size: 110%;
+}
+section.view13 .container .contact .right:hover .outer {
+  background: linear-gradient(180deg, transparent 60%, rgba(255, 255, 255, 0.558));
+  transition: all 0.3s ease;
 }
 
 footer .container .foot {

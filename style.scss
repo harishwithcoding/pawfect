@@ -384,9 +384,14 @@ section.view2 {
         width: 50%;
         background-image: url("https://framerusercontent.com/images/QWgpJ9hEbq3Aw4HL2CtbHl2nI.jpg?scale-down-to=1024");
         height: 500px;
-        background-size: cover;
+        background-size: 140%;
         background-position: center;
         border-radius: 30px;
+        background-repeat: no-repeat;
+        transition: all 0.3s ease;
+      }
+      .right:hover {
+        background-size: 150%;
       }
     }
   }
@@ -438,9 +443,14 @@ section.view4 {
         width: 50%;
         background-image: url("https://framerusercontent.com/images/iIZ9w5rwoiD2lXjeXBB0W5m6T8.jpg?scale-down-to=1024");
         height: 500px;
-        background-size: cover;
+        background-size: 135%;
         background-position: center;
         border-radius: 30px;
+        background-repeat: no-repeat;
+        transition: all 0.3s ease;
+      }
+      .left:hover {
+        background-size: 145%;
       }
       .right {
         width: 50%;
@@ -564,6 +574,8 @@ section.view5 {
             gap: 16px;
             text-align: center;
             padding: 20px 30px;
+            transition: all 0.3s ease;
+            cursor: pointer;
             img {
               width: 40px;
               height: 40px;
@@ -577,6 +589,13 @@ section.view5 {
               font-weight: 400;
               color: #6e6e6e;
             }
+          }
+          .card:hover {
+            background-color: #ff55000f;
+          }
+          .card:hover img {
+            scale: 1.2;
+            transition: all 0.3s ease;
           }
         }
       }
@@ -629,14 +648,24 @@ section.view6 {
           object-position: center;
           overflow: hidden;
           border-radius: 30px;
+          transition: all 0.3s ease;
         }
+        img:hover {
+          transform: scale(1.02);
+        }
+
         video {
           width: 364px;
           height: 455px;
           object-fit: cover;
           object-position: center;
           overflow: hidden;
+          transition: all 0.3s ease;
+
           border-radius: 30px;
+        }
+        video:hover {
+          transform: scale(1.02);
         }
       }
     }
@@ -688,12 +717,16 @@ section.view7 {
             flex-direction: column;
             gap: 80px;
             padding: 20px 30px;
+            transition: all 0.3s ease;
+            border-radius: 30px;
+
             img {
               width: 40px;
               height: 40px;
               background-color: orangered;
               padding: 10px;
               border-radius: 50%;
+              transition: all 0.3s ease;
             }
             .text {
               display: flex;
@@ -713,8 +746,16 @@ section.view7 {
                 padding: 5px 10px;
                 font-size: 14px;
                 border-radius: 30px;
+                cursor: pointer;
               }
             }
+          }
+          .card:hover {
+            background-color: #ff55000f;
+            cursor: pointer;
+          }
+          .card:hover img {
+            scale: 1.2;
           }
           .card:nth-last-child(1) {
             position: relative;
@@ -830,8 +871,13 @@ section.view8 {
           height: 500px;
           background-image: url("https://framerusercontent.com/images/h3ag3nzB6eAzXduUkQGSoHxnJe0.jpg");
           background-position: center;
-          background-size: cover;
+          background-size: 140%;
           border-radius: 30px;
+          transition: all 0.3s ease;
+        }
+        .left:hover {
+          background-size: 150%;
+          cursor: pointer;
         }
         .right {
           width: 50%;
@@ -910,15 +956,19 @@ section.view9 {
           justify-content: center;
           gap: 50px;
           .card {
+            padding: 10px;
             width: 100%;
             display: flex;
             flex-direction: column;
             gap: 32px;
             width: 350px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
             .star {
               display: flex;
               gap: 2px;
               img {
+                transition: all 0.3s ease;
                 width: 22px;
               }
               p {
@@ -941,6 +991,7 @@ section.view9 {
                 object-fit: cover;
                 object-position: center;
                 border-radius: 50%;
+                transition: all 0.3s ease;
               }
               p {
                 font-size: 20px;
@@ -948,6 +999,12 @@ section.view9 {
                 color: black;
               }
             }
+          }
+          .card:hover {
+            background-color: #ff55000f;
+          }
+          .card:hover .bottom img {
+            scale: 1.05;
           }
         }
       }
@@ -1236,9 +1293,21 @@ section.view13 {
         background-image: url("https://framerusercontent.com/images/vt47NEgxpMcLLECr1LmFFHnCKE.jpg?scale-down-to=1024");
         height: 550px;
         border-radius: 30px;
-        background-size: cover;
+        background-size: 100%;
         background-position: center;
         position: relative;
+        transition: all 0.3s ease;
+        overflow: hidden;
+        .outer {
+          width: 100%;
+          height: 100%;
+          transition: all 0.3s ease;
+          background: linear-gradient(
+            180deg,
+            transparent 60%,
+            rgba(255, 255, 255, 0)
+          );
+        }
         .review {
           position: absolute;
           bottom: 0px;
@@ -1280,6 +1349,17 @@ section.view13 {
             }
           }
         }
+      }
+      .right:hover {
+        background-size: 110%;
+      }
+      .right:hover .outer {
+        background: linear-gradient(
+          180deg,
+          transparent 60%,
+          rgba(255, 255, 255, 0.558)
+        );
+        transition: all 0.3s ease;
       }
     }
   }
